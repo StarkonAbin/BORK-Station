@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The logo as a plain shape: half a controller, half a monitor. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M32.5,44.5C34,40 39,37.5 44,37.5H57.3L51.8,51H57.3L53,61.5H44.5C41,61.5 38,65 35,68C31,72 27,69 27.5,63C28,57 30.5,50 32.5,44.5zM60,35H77.500A2,2 0 0 1 79.5,37V61.5A2,2 0 0 1 77.5,63.5H55L60.5,49.5H54.5zM54,65H61L62,68.500H66.500V70H52z" />
+</vector>

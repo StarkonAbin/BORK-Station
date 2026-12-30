@@ -1,0 +1,8 @@
+build/
+backups/
+*.apk
+*.idsig
+*.keystore
+*.jks
+/*-preview.png
+.DS_Store
