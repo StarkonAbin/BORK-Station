@@ -2,56 +2,95 @@
 
 <h1 align="center">BORK Station</h1>
 
-<p align="center"><b>BORK - Bored at Work.</b><br>Use your phone as a console at work. Similar to Samsung DeX, but optimized for gaming.</p>
+<p align="center"><b>BORK - Bored at Work.</b></p>
 
-Plug your Android phone into a monitor, pick a game, and play it full screen at the monitor's own resolution and refresh rate. Your phone becomes the gamepad.
+<p align="center">Use your phone as a console at work. Similar to DeX, but stripped down and optimized for gaming.<br>Simply connect your phone to a monitor, and game away!<br>Depending on your device, also supports high refresh rate output.</p>
 
 ![A phone used as a gamepad, with its game extended to a monitor](docs/hero.svg)
 
-**[Download BORK.apk](https://github.com/StarkonAbin/BORK-Station/releases/latest/download/BORK.apk)** (Android 12 or newer)
+<p align="center"><b><a href="https://github.com/StarkonAbin/BORK-Station/releases/latest/download/BORK.apk">Download BORK.apk</a></b> · <a href="#minimum-requirements">Minimum requirements</a> · <a href="#first-start">First start</a></p>
 
-## Features
+## Console Home Screen at Work, or Anywhere Really...
 
-### A console home screen on your monitor
-No desktop, no taskbar, no menus. Just your games, picked with a gamepad.
+Lunch break. There's a perfectly good monitor on your desk, and a perfectly good console in your pocket.
+
+A simple yet sleek home for all your games. No complicated personalization or setup: just plug it in, set up debugging once, and enjoy your games on the big screen.
+
+- Full-screen games, with no desktop, taskbar or windows in the way
+- Browse and launch everything with a gamepad
+- Wi-Fi and battery always in sight
 
 ![BORK's game selector on the monitor](docs/monitor.png)
 
-### Everything else stays on the phone
-Tap an app to play it on the monitor. Hold it to add it to your game library or pin it to the front.
+## Your Library, Your Rules
+
+Got 200 apps but only play five? Your monitor only needs to know about the five.
+
+Tap any app on your phone to send it to the monitor. Hold it to add it to your library, or pin your current obsession to the front. All the settings stay on the phone, so the big screen is just for games.
 
 ![BORK's home on the phone, with the game library](docs/home.png)
 
-### Your phone is the gamepad
-Two sticks, D-pad, triggers, bumpers, L3/R3, and a touchpad for games that need a pointer. The keyboard button opens Android's keyboard, so you can type on the monitor.
+## Your Phone as the Gamepad
+
+Forgot your gamepad at home? Don't worry, we got you! Gamepad, touchpad and keyboard, all in one place.
+
+- **Gamepad:** two sticks, D-pad, ABXY, bumpers, triggers, L3/R3, and - / +
+- **Touchpad:** for games and menus that expect a finger
+- **Keyboard:** type on the monitor with your phone's own keyboard, for logins and chat
 
 ![The on-screen gamepad](docs/gamepad.png)
 
-### Make the gamepad yours
-Drag any section to move it. Drag its yellow dot to resize it.
+## Gamepad Customization
+
+Big thumbs? Small phone? Strong opinions about where the D-pad goes?
+
+It's customizable too! Simply drag to move, and pull the yellow dot to resize. Changed your mind? Reset brings the original layout back.
 
 ![The gamepad editor](docs/editor.png)
 
-### Choose resolution and refresh rate
-BORK lists what your monitor offers and holds your choice while you play.
+## Performance Monitor
 
-![The refresh rate list, from 50 to 200 Hz](docs/rates.png)
+Brought your controller with you? Use your phone as the performance monitor dock!
 
-It also warns you before a setting that can heat up the phone.
+- **FPS and 1% lows,** with a graph of the last minute
+- **CPU and GPU** clock speed, load and temperature
+- **Battery** level and temperature
+- **RAM** usage
+- **Simple view,** for when you only want the essentials
+- **FPS counter on the monitor,** on the left, in the middle or on the right
 
-![The overheating warning](docs/warning.png)
-
-### Performance Monitor
-FPS, 1% lows, CPU, GPU, temperatures and RAM, live on the phone while you play. You can also show an FPS counter on the monitor, on the left, in the middle or on the right.
+What you see depends on what your phone lets BORK read.
 
 ![The Performance Monitor](docs/performance.png)
 
-## What you need
+## High Refresh Rate Output
 
-- Android 12 or newer
-- A phone or tablet that supports **video output over USB-C**. Many cheaper phones don't.
-- A USB-C to HDMI adapter and a monitor
-- Wi-Fi, to start BORK's helper
+That office monitor might be faster than anyone at work realizes.
+
+Pick the resolution and refresh rate your monitor offers, and BORK holds them while you play. We've had it running at 1080p and 200 Hz. How high you can go depends on your phone, adapter, monitor and game.
+
+![The refresh rate list, from 50 to 200 Hz](docs/rates.png)
+
+## Keeps Its Cool, or at Least Warns You
+
+Pushing pixels makes phones hot. Before you pick a demanding resolution or refresh rate, BORK tells you what you're getting into. Got a phone cooler? Now's its time to shine.
+
+![The overheating warning](docs/warning.png)
+
+## Minimum Requirements
+
+| | Minimum | For high refresh rates |
+| --- | --- | --- |
+| **System** | Android 12 | Android 14 or newer, for the best gamepad support |
+| **Phone or tablet** | USB-C port with **DisplayPort Alt Mode** (video output) | A device that can output more than 60 Hz |
+| **Connection** | USB-C to HDMI adapter, or a USB-C cable that carries video | Adapter and cable rated for your resolution and refresh rate, such as 1080p at 120 Hz |
+| **Monitor** | Any monitor or TV with HDMI, or with USB-C video input | A high refresh rate monitor |
+| **Setup** | Developer options with Wireless debugging, and Wi-Fi to start BORK | Same |
+| **Controller** | None, your phone is one | Optional |
+
+**Not sure your phone has video output?** Look up its specs for "DisplayPort", "DP Alt Mode" or "video output" over USB-C. A USB-C port alone isn't enough: phones with USB 2.0 ports usually can't do it. If plugging in a monitor already mirrors your screen, you're good to go.
+
+**A power tip:** an adapter with a USB-C charging port lets you charge while you play.
 
 ## Tested on
 
