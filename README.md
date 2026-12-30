@@ -71,6 +71,18 @@ Pushing pixels makes phones hot. Before you pick a demanding resolution or refre
 
 ![The overheating warning](docs/warning.png)
 
+## First start
+
+1. Open BORK on the phone. When it asks, allow it to display over other apps.
+2. Connect to Wi-Fi. In Developer options, turn on **Wireless debugging** and tap its name to open it.
+3. Tap **Pair device with pairing code** and leave the code on screen.
+4. Pull down the notifications and type the code into BORK's.
+5. Plug in the monitor and tap **Take over**.
+
+You only pair once. After a phone restart, the helper has to start again, which needs Wi-Fi and Wireless debugging.
+
+If you'd rather not pair, connect the phone to a computer with USB debugging and run `./start-helper.sh`.
+
 ## Minimum Requirements
 
 | | Minimum | Recommended |
@@ -116,18 +128,6 @@ This runs the tests and creates `BORK.apk`. With USB debugging on and the phone 
 ```bash
 adb install -r BORK.apk
 ```
-
-## First start
-
-1. Open BORK on the phone. When it asks, allow it to display over other apps.
-2. Connect to Wi-Fi. In Developer options, turn on **Wireless debugging** and tap its name to open it.
-3. Tap **Pair device with pairing code** and leave the code on screen.
-4. Pull down the notifications and type the code into BORK's.
-5. Plug in the monitor and tap **Take over**.
-
-You only pair once. After a phone restart, the helper has to start again, which needs Wi-Fi and Wireless debugging.
-
-If you'd rather not pair, connect the phone to a computer with USB debugging and run `./start-helper.sh`.
 
 ## Why it needs a helper
 
