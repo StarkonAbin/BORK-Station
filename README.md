@@ -24,8 +24,6 @@ A simple yet sleek home for all your games. No complicated personalization or se
 
 ## Your Library, Your Rules
 
-Got 200 apps but only play five? Your monitor only needs to know about the five.
-
 Tap any app on your phone to send it to the monitor. Hold it to add it to your library, or pin your current obsession to the front. All the settings stay on the phone, so the big screen is just for games.
 
 ![BORK's home on the phone, with the game library](docs/home.png)
@@ -41,8 +39,6 @@ Forgot your gamepad at home? Don't worry, we got you! Gamepad, touchpad and keyb
 ![The on-screen gamepad](docs/gamepad.png)
 
 ## Gamepad Customization
-
-Big thumbs? Small phone? Strong opinions about where the D-pad goes?
 
 It's customizable too! Simply drag to move, and pull the yellow dot to resize. Changed your mind? Reset brings the original layout back.
 
@@ -65,8 +61,6 @@ What you see depends on what your phone lets BORK read.
 
 ## High Refresh Rate Output
 
-That office monitor might be faster than anyone at work realizes.
-
 Pick the resolution and refresh rate your monitor offers, and BORK holds them while you play. We've had it running at 1080p and 200 Hz. How high you can go depends on your phone, adapter, monitor and game, and some devices only let you change it in their own settings.
 
 ![The refresh rate list, from 50 to 200 Hz](docs/rates.png)
@@ -86,7 +80,6 @@ Pushing pixels makes phones hot. Before you pick a demanding resolution or refre
 | **Connection** | USB-C to HDMI adapter, or a USB-C cable that carries video | Adapter and cable rated for your resolution and refresh rate, such as 1080p at 120 Hz |
 | **Monitor** | Any monitor or TV with HDMI, or with USB-C video input | A high refresh rate monitor |
 | **Setup** | Developer options with Wireless debugging, and Wi-Fi to start BORK | Same as minimum |
-| **Controller** | None, your phone is one | Any Android-compatible controller, if you like real buttons |
 
 **Not sure your phone has video output?** Look up its specs for "DisplayPort", "DP Alt Mode" or "video output" over USB-C. A USB-C port alone isn't enough: phones with USB 2.0 ports usually can't do it. If plugging in a monitor already mirrors your screen, you're good to go.
 
