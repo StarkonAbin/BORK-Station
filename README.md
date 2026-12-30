@@ -101,9 +101,15 @@ If you'd rather not pair, connect the phone to a computer with USB debugging and
 
 Android doesn't let normal apps put other apps on an external display, or control them there. BORK's helper runs with the same access as a computer with USB debugging, which does allow it. Pairing gives BORK that access, so only do it if you trust the build you installed. BORK's only network connection is to the phone's own Wireless debugging, on the phone itself.
 
-## Credits
+## Font credits
 
-- [Raster Forge](https://www.ggbot.net) by GGBotNet, CC0
-- Not Jam Mono by Not Jam, CC0
+BORK's look owes a lot to two free pixel fonts. Thank you to the people who made them!
+
+| Font | Made by | Used for | Licence |
+| --- | --- | --- | --- |
+| [Raster Forge](https://ggbot.itch.io/raster-forge-font) | [GGBotNet](https://www.ggbot.net) | Titles, big numbers, gamepad and home buttons | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Not Jam Mono Clean](https://not-jam.itch.io/not-jam-mono-clean-13) (16 px) | [Not Jam](https://not-jam.itch.io) | All other text | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## Trademarks
 
 Game names, icons and artwork in the screenshots belong to their owners. BORK is not affiliated with them, or with Samsung.
