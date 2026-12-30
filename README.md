@@ -30,7 +30,7 @@ Tap any app on your phone to send it to the monitor. Hold it to add it to your l
 
 ## Your Phone as the Gamepad
 
-Forgot your gamepad at home? Don't worry, we got you! Gamepad, touchpad and keyboard, all in one place.
+Forgot your gamepad at home? Don't worry, we got you! Gamepad, touchpad and keyboard, all in one place. It's not ideal, but it's something 🤷‍♂️
 
 - **Gamepad:** two sticks, D-pad, ABXY, bumpers, triggers, L3/R3, and - / +
 - **Touchpad:** for games and menus that expect a finger
