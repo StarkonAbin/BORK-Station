@@ -6,7 +6,9 @@
 
 Plug your Android phone into a monitor, pick a game, and play it full screen at the monitor's own resolution and refresh rate. Your phone becomes the gamepad.
 
-![Balatro running full screen on a monitor, with BORK's FPS counter](docs/game.jpg)
+![A phone used as a gamepad, with its game extended to a monitor](docs/hero.svg)
+
+**[Download BORK.apk](https://github.com/StarkonAbin/BORK-Station/releases/latest/download/BORK.apk)** (Android 12 or newer)
 
 ## Features
 
@@ -63,7 +65,13 @@ Other brands haven't been tried with a real monitor yet. If you try one, please 
 
 On Android 12 and 13, some games may ignore the on-screen gamepad, because Android doesn't present it as a real controller there.
 
-## Build and install
+## Install
+
+1. On your phone, [download BORK.apk](https://github.com/StarkonAbin/BORK-Station/releases/latest/download/BORK.apk) and open it.
+2. If Android asks, allow your browser to install apps. It may warn you because BORK isn't from the Play Store.
+3. Continue with [First start](#first-start).
+
+## Build it yourself
 
 You need a JDK (17 or newer) and the Android SDK with a platform, build tools and adb.
 
