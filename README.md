@@ -67,26 +67,26 @@ What you see depends on what your phone lets BORK read.
 
 That office monitor might be faster than anyone at work realizes.
 
-Pick the resolution and refresh rate your monitor offers, and BORK holds them while you play. We've had it running at 1080p and 200 Hz. How high you can go depends on your phone, adapter, monitor and game.
+Pick the resolution and refresh rate your monitor offers, and BORK holds them while you play. We've had it running at 1080p and 200 Hz. How high you can go depends on your phone, adapter, monitor and game, and some devices only let you change it in their own settings.
 
 ![The refresh rate list, from 50 to 200 Hz](docs/rates.png)
 
 ## Keeps Its Cool, or at Least Warns You
 
-Pushing pixels makes phones hot. Before you pick a demanding resolution or refresh rate, BORK tells you what you're getting into. Got a phone cooler? Now's its time to shine.
+Pushing pixels makes phones hot. Before you pick a demanding resolution or refresh rate, BORK tells you what you're getting into. Got a phone cooler? This is its moment.
 
 ![The overheating warning](docs/warning.png)
 
 ## Minimum Requirements
 
-| | Minimum | For high refresh rates |
+| | Minimum | Recommended |
 | --- | --- | --- |
 | **System** | Android 12 | Android 14 or newer, for the best gamepad support |
-| **Phone or tablet** | USB-C port with **DisplayPort Alt Mode** (video output) | A device that can output more than 60 Hz |
+| **Phone or tablet** | USB-C port with **DisplayPort Alt Mode** (video output) | One that can output more than 60 Hz |
 | **Connection** | USB-C to HDMI adapter, or a USB-C cable that carries video | Adapter and cable rated for your resolution and refresh rate, such as 1080p at 120 Hz |
 | **Monitor** | Any monitor or TV with HDMI, or with USB-C video input | A high refresh rate monitor |
-| **Setup** | Developer options with Wireless debugging, and Wi-Fi to start BORK | Same |
-| **Controller** | None, your phone is one | Optional |
+| **Setup** | Developer options with Wireless debugging, and Wi-Fi to start BORK | Same as minimum |
+| **Controller** | None, your phone is one | Any Android-compatible controller, if you like real buttons |
 
 **Not sure your phone has video output?** Look up its specs for "DisplayPort", "DP Alt Mode" or "video output" over USB-C. A USB-C port alone isn't enough: phones with USB 2.0 ports usually can't do it. If plugging in a monitor already mirrors your screen, you're good to go.
 
